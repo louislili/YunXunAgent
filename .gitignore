@@ -1,0 +1,198 @@
+# ==========================================
+# 🚀 AI智能说明书系统 - Git忽略规则
+# ==========================================
+
+# ==========================================
+# 🔒 安全敏感文件（重要！）
+# ==========================================
+# 环境变量文件 - 包含敏感配置信息
+.env
+.env.*
+*.local
+
+# 密钥和证书文件
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# 配置文件备份
+*.bak
+*.backup
+*.swp
+*.swo
+
+# ==========================================
+# 📦 依赖和构建文件
+# ==========================================
+
+# 依赖包目录
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 构建输出目录
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+
+# ==========================================
+# 🖥️ 操作系统文件
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ==========================================
+# 🛠️ 开发工具文件
+# ==========================================
+
+# VS Code（保留扩展配置）
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.template
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# WebStorm
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Vim
+*.swp
+*.swo
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# 🧪 测试文件
+# ==========================================
+
+# Cypress测试
+/cypress/videos/
+/cypress/screenshots/
+/cypress/downloads/
+
+# Playwright测试
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# ==========================================
+# 📊 日志和临时文件
+# ==========================================
+
+# 日志文件
+logs/
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+.tmp/
+
+# 缓存目录
+.cache/
+.parcel-cache/
+.eslintcache
+
+# ==========================================
+# 🌐 部署和容器文件
+# ==========================================
+
+# Docker（保留模板文件）
+Dockerfile
+!Dockerfile.template
+
+# Nginx配置（保留模板文件）
+nginx.conf
+!nginx.conf.template
+
+# PM2配置（保留模板文件）
+ecosystem.config.js
+!ecosystem.config.js.template
+
+# ==========================================
+# 📱 移动端文件
+# ==========================================
+
+# 微信小程序
+/miniprogram_npm/
+/project.config.json
+/sitemap.json
+
+# React Native
+.expo/
+.expo-shared/
+
+# ==========================================
+# 🎨 设计文件
+# ==========================================
+
+# Figma导出文件
+*.fig
+
+# Sketch文件
+*.sketch
+
+# Adobe文件
+*.psd
+*.ai
+*.indd
+
+# ==========================================
+# 📋 项目特定文件
+# ==========================================
+
+# 本地开发配置
+/config/local.*
+/src/config/local.*
+
+# 上传的测试文件
+/uploads/test/
+/public/uploads/test/
+
+# 生成的文档
+/docs/generated/
+/docs/dist/
+
+# ==========================================
+# ⚠️ 重要提醒
+# ==========================================
+# 在添加新的忽略规则时，请考虑：
+# 1. 是否包含敏感信息？
+# 2. 是否是临时文件？
+# 3. 是否会影响其他开发者？
+# 4. 是否需要保留模板文件？
+# 
+# 如果有疑问，请在团队内讨论后再添加！
